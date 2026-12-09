@@ -70,6 +70,10 @@ Native workflows through REA normally begin with `open_binary`, then `binary_ses
 `analyze_function`, `procedure_pseudo_code`, `search_strings`, or `xrefs`.
 Target-free inspection commands take a path argument and need no open call.
 
+When you need a local file and its location is unknown, you can use `fd` to
+search by filename across all drives. On Windows, use the drive-root loop
+below with a pattern for the file you need.
+
 #### Open an IDA Pro target on Windows
 
 Prefer `ida-cli` for IDA Pro. Reuse a running broker or start `ida-cli serve`
