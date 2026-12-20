@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "description": "Drive REA through a warm background daemon without loading its tool catalog into context.",
   "author": {
-    "name": "rea-session"
+    "name": "Fan Yang"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": [
     "reverse-engineering",
     "mcp",
